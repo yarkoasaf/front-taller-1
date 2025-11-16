@@ -9,7 +9,9 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 
 const router = createBrowserRouter([
   {path: "/", element: <App />},
-  {path: "*", element: <div>404 Not Found</div>}
+  {path: "*", element: <div>404 Not Found</div>},
+  {path: "/about", element: <div>About Page</div>},
+  {path: "/contact", element: <div>Contact Page</div>}
 ]);
 
 createRoot(document.getElementById('root')).render(
