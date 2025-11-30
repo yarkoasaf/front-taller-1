@@ -1,6 +1,7 @@
 import React from 'react'
 import { Menubar } from 'primereact/menubar'
 import { Outlet, useNavigate } from 'react-router-dom'
+import 'primeicons/primeicons.css';
 //
 
 //
@@ -14,13 +15,16 @@ const MainContainer = () => {
             command: () => navigate('/')
         },
         {
-            label: 'Registrar Lectura',
+            label: 'Implementacion - PokeAPI',
             icon: 'pi pi-star',
+            command: () => navigate('/Implementacion'),
+        },
+        {
+            label: 'Registrar Lectura',
             command: () => navigate('/Registrar-Lectura')
         },
         {
             label: 'Mediciones Existentes',
-            icon: 'pi pi-star',
             command: () => navigate('/Mediciones-Existentes')
         },
     ];
